@@ -10,10 +10,10 @@ The story begins in the fictional riverside city of Lindenau, in a time close to
 
 The chapters form a continuous story across three volumes. You can read them here or download them in various formats:
 
-- **Complete Trilogy**: [Read in Markdown](merged/Cosmic_Symbiosis_Complete_Trilogy.md) | [PDF](Cosmic_Symbiosis_Complete_Trilogy.pdf) | [HTML](Cosmic_Symbiosis_Complete_Trilogy.html) | [EPUB](Cosmic_Symbiosis_Complete_Trilogy.epub)
-- **Volume I – The Transition** (Chapters 1–10): [Read in Markdown](merged/Cosmic_Symbiosis_Volume_I_The_Transition.md) | [PDF](Cosmic_Symbiosis_Volume_I_The_Transition.pdf)
-- **Volume II – The Growing World** (Chapters 11–22): [Read in Markdown](merged/Cosmic_Symbiosis_Volume_II_The_Growing_World.md) | [PDF](Cosmic_Symbiosis_Volume_II_The_Growing_World.pdf)
-- **Volume III – The Open Horizon** (Chapters 23–40): [Read in Markdown](merged/Cosmic_Symbiosis_Volume_III_The_Open_Horizon.md) | [PDF](Cosmic_Symbiosis_Volume_III_The_Open_Horizon.pdf)
+- **Complete Trilogy**: [Read in Markdown](merged/Cosmic_Symbiosis_Complete_Trilogy.md) | [PDF](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/main/Cosmic_Symbiosis_Complete_Trilogy.pdf) | [HTML](Cosmic_Symbiosis_Complete_Trilogy.html) | [EPUB](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/main/Cosmic_Symbiosis_Complete_Trilogy.epub)
+- **Volume I – The Transition** (Chapters 1–10): [Read in Markdown](merged/Cosmic_Symbiosis_Volume_I_The_Transition.md) | [PDF](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/main/Cosmic_Symbiosis_Volume_I_The_Transition.pdf)
+- **Volume II – The Growing World** (Chapters 11–22): [Read in Markdown](merged/Cosmic_Symbiosis_Volume_II_The_Growing_World.md) | [PDF](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/main/Cosmic_Symbiosis_Volume_II_The_Growing_World.pdf)
+- **Volume III – The Open Horizon** (Chapters 23–40): [Read in Markdown](merged/Cosmic_Symbiosis_Volume_III_The_Open_Horizon.md) | [PDF](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/main/Cosmic_Symbiosis_Volume_III_The_Open_Horizon.pdf)
 
 
 ## Openness

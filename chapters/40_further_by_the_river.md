@@ -234,7 +234,7 @@ Lina pointed to the name.
 
 Michael Kraft.
 
-The origins of this version also included the thoughts of Annette Englhard and an exchange with an artificial intelligence known at the time as ChatGPT. Together, they had opened up a space for thought. None of those involved could have known what might one day come of the sentences written there. The later artificial intelligences Nuri worked with were not identical to that system. But the old texts were accessible to them, too, and some of them could make something different of the questions from what the people of their time had imagined.
+The origins of this version also included the thoughts of Die Waldgestalt and an exchange with an artificial intelligence known at the time as ChatGPT. Together, they had opened up a space for thought. None of those involved could have known what might one day come of the sentences written there. The later artificial intelligences Nuri worked with were not identical to that system. But the old texts were accessible to them, too, and some of them could make something different of the questions from what the people of their time had imagined.
 
 Lina liked the fact that people could read them and go on using them.
 
